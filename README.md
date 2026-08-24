@@ -39,3 +39,7 @@ Task C** erweitert, um die Wirkung live zu testen.
 Für die Workshop-V2-Materialien wurde der Ordner `Matierlas/` ergänzt.
 Zusätzlich liegt der bestehende `cheat-sheets/`-Inhalt als Archivkopie unter
 `archiv/cheat-sheets/`.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
